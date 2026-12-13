@@ -6,6 +6,16 @@ GOGO는 Codex CLI와 Claude Code에서 쓴 토큰으로 연료를 채우는 터�
 
 [DevFest 2026 · Build 트랙](docs/devfest/README.md) · [2분 30초 시연 대본](docs/devfest/showcase.md) · [플레이 가이드](docs/play.md)
 
+## Ridge Pass 한 판
+
+[![출발 신호등 다섯 개가 켜진 Ridge Pass · 클릭하면 MP4 영상이 열립니다](docs/images/start.png)](https://raw.githubusercontent.com/kmellon-p/gogo/v0.1.0/docs/video/gogo.mp4)
+
+[▶ 플레이 영상 보기 · 50초](https://raw.githubusercontent.com/kmellon-p/gogo/v0.1.0/docs/video/gogo.mp4) · [MP4 다운로드](https://github.com/kmellon-p/gogo/releases/download/v0.1.0/gogo.mp4) · [전체 갤러리](docs/screen.md)
+
+| 길막 · B | 드리프트 · ← + D | 퍼펙트 부스트 |
+| --- | --- | --- |
+| ![주황색 차단선이 펼쳐진 차량](docs/images/block.png) | ![파란 스파크를 튀기는 드리프트](docs/images/drift.png) | ![퍼펙트 드리프트 가속](docs/images/boost.png) |
+
 ## 화면 한눈에 보기
 
 ![왼쪽 GOGO의 산악 코스, 순위와 연료 계기판, 오른쪽 Codex CLI 대화창](docs/images/gogo-codex.png)

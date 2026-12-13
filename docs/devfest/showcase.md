@@ -1,5 +1,7 @@
 # GOGO 쇼케이스 · 2분 30초
 
+[현장 재생용 영상 내려받기 · 50초](https://github.com/kmellon-p/gogo/releases/download/v0.1.0/gogo.mp4) · [주요 장면](../screen.md)
+
 발표 전에 [설치](../../README.md)를 마치고 터미널을 좌우로 나눕니다. 왼쪽은 90열 이상 확보하고 오른쪽은 프로젝트 폴더에서 Codex CLI를 열어 둡니다. [분할 화면 캡처](../screen.md)와 [드리프트 장면](../images/ridge-pass.png)을 미리 열어 두면 네트워크가 느려도 설명을 이어갈 수 있습니다.
 
 | 시간 | 화면에서 할 일 | 발표 멘트 |

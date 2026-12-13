@@ -1,0 +1,8 @@
+/gogo
+/bin/
+.DS_Store
+*.test
+*.out
+.env
+.env.*
+*.jsonl
